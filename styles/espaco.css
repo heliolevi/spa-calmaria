@@ -1,0 +1,24 @@
+
+
+.container__secao--espaco{
+    background-color: var(--cor-espaco);
+    padding: 60px 0;
+}
+
+.container__secao--conteudo--espaco--imagens{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.container__secao--conteudo--espaco{
+     display: flex;          /* 1. Usa flexbox para organizar os itens */
+    margin-bottom: 30px;
+    flex-direction: column;  /* 2. Empilha os itens (um embaixo do outro) */
+    align-items: center;     /* 3. Alinha horizontalmente ao centro */
+    text-align: center;      /* 4. Garante que o texto dentro das tags também centralize */
+    font-size: medium;
+
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/cabecalho.css">
+    <link rel="stylesheet" href="./styles/container--primeiro.css">
+    <link rel="stylesheet" href="./styles/container--secao.css">
+    <link rel="stylesheet" href="./styles/container--cards.css">
+    <link rel="stylesheet" href="./styles/container--inscricao.css">
+    <link rel="stylesheet" href="./styles//container--contato.css">
+    <link rel="stylesheet" href="./styles/rodape.css">
+    <link rel="shortcut icon" href="./assets/Favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&family=Open+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/styles/contato.css">
+    <title>Calmaria Spa</title>
+</head>
+
+<body>
+     <div class="cabecalho">
+        <div class="cabecalho__nav">
+            <a>
+                <img class="cabecalho__nav--logo" src="./assets/logo.png">
+            </a>
+            <span class="cabecalho__nav--line"></span>
+            <div class="cabecalho__nav--lista">
+                <div class="cabecalho__lista-item"><a href="/espaco.html">Espaço</a></div>
+                <div class="cabecalho__lista-item"><a href="/index.html">Serviços</a></div>
+                <div class="cabecalho__lista-item"><a href="/contato.html">Contato</a></div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="container--contato">
+            <header class="conteiner--contato__header">
+                <h1>Entre em contato</h1>
+                <p>Entre em contato conosco preenchendo o formulário abaixo:</p>
+            </header>
+        
+            <form action="#" class="formulario">
+                <div class="formulario__campo">
+                    <label for="nome">Nome completo:</label>        
+                    <input id="nome" type="text" name="nome" required>
+                </div>
+
+                <div class="formulario__campo">
+                    <label for="email">E-mail:</label>
+                    <input id="email" type="email" name="email" required>
+                </div>
+                
+                 <div class="formulario__campo">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required style="align-items: flex-start;"></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+       <div class="rodape">
+        <p>Acesse nossas redes:</p>
+        <div class="rodape__nav--lista">
+            <div><a href="#" class="rodape__nav--lista--whatsapp"></a></div>
+            <div><a href="#" class="rodape__nav--lista--instagram"></a></div>
+            <div><a href="#" class="rodape__nav--lista--tiktok"></a></div>
+        </div>
+        <p>Desenvolvido por Hélio Levi - Criado do curso Alura. Projeto fictício sem fins comerciais.</p>
+    </div>
+</body>

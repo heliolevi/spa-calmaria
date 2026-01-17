@@ -1,0 +1,121 @@
+/* ===== SEÇÃO CONTATO ===== */
+.container--contato {
+    /* layout geral da seção */
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* animação */
+    animation: fadeUp 0.6s ease-out forwards;
+}
+
+/* ===== CABEÇALHO DA SEÇÃO ===== */
+.conteiner--contato__header {
+    /* título e texto */
+    display: flex;          /* 1. Usa flexbox para organizar os itens */
+    margin-bottom: 30px;
+    flex-direction: column;  /* 2. Empilha os itens (um embaixo do outro) */
+    align-items: center;     /* 3. Alinha horizontalmente ao centro */
+    text-align: center;      /* 4. Garante que o texto dentro das tags também centralize */
+    font-size: medium;
+
+
+}
+
+/* ===== FORMULÁRIO ===== */
+.formulario {
+    /* organização do form */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;    /* Ocupa a largura disponível */
+    max-width: 500px;   /* Mas não passa de 500px para não ficar gigante */
+    margin: 0 auto; /* Centraliza o formulário na página */
+
+    opacity: 0;
+    animation: fadeUp 0.6s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+/* ===== CAMPOS ===== */
+.formulario__campo {
+    /* wrapper do label + input */
+    text-align: center;
+    width: 100%;
+    align-items: center;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formulario__campo label {
+    /* texto do label */
+    padding-top: 8px; /* Um ajuste fino para a label ficar exatamente na mesma altura do início do texto dentro da caixa */
+    width: 25%;      /* Ajuste a largura da label conforme sua necessidade */
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: medium;
+    cursor: text;
+}
+
+.formulario__campo input,
+.formulario__campo textarea {
+    /* campos */
+    font-size: 1.4rem;
+    padding: 0.8rem;
+    transition: all 0.3s ease; /* Transição suave para o foco */
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+
+}
+
+/* ===== BOTÃO ===== */
+.formulario button {
+    /* botão enviar */
+    border-radius: 2rem;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border-color: #4CAF50;
+    padding: 1.2rem 2rem;
+    font-weight: 400;
+    border: 1px solid ;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease; /* Faz a mudança de cor ser suave, não brusca */
+    width: 100%;              /* No SPA, botões largos são ótimos para mobile */
+    margin-top: 10px;
+}
+
+.formulario button:hover {
+    transform: scale(1.02);    /* O botão cresce levemente, parece que "reage" ao usuário */
+    box-shadow: 0 0 5px rgba(65, 99, 218, 0.5); /* Sombra azul suave */
+
+}
+
+.formulario__campo input:focus,
+.formulario__campo textarea:focus {
+    border-color: #4163DA; /* Cor do contorno quando o campo está em foco */
+    box-shadow: 0 0 5px rgba(65, 99, 218, 0.5); /* Sombra azul suave */
+    outline: none; /* Remove o contorno padrão do navegador */
+}
+
+.formulario__campo input:hover,
+.formulario__campo textarea:hover {
+    border-color: #4163DA; /* Cor do contorno quando o campo está em foco */
+    box-shadow: 0 0 5px rgba(65, 99, 218, 0.5); /* Sombra azul suave */
+    outline: none; /* Remove o contorno padrão do navegador */
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
